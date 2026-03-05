@@ -1,0 +1,110 @@
+.lista-habitos {
+  margin-top: 30px;
+}
+
+.lista-habitos h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.habitos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.habito-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.habito-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.3);
+}
+
+.habito-card h3 {
+  color: #667eea;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.habito-card .descricao {
+  color: #555;
+  margin-bottom: 15px;
+  flex-grow: 1;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.meta-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.meta-info .data {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.btn-deletar {
+  padding: 10px 16px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-deletar:hover {
+  background: #ff5252;
+  transform: scale(1.02);
+}
+
+.lista-vazia {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+
+.lista-vazia p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.lista-vazia p:first-child {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .habitos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .habito-card {
+    padding: 15px;
+  }
+
+  .habito-card h3 {
+    font-size: 1.1rem;
+  }
+}
